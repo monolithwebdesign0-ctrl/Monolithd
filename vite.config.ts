@@ -17,9 +17,7 @@ export default defineConfig({
       allowedHosts: true,
     },
   },
-  nitro: {
-    preset: "node-server",
-  },
+  // Nitro uses the Cloudflare target by default (see comment at the top), so no preset override here.
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
